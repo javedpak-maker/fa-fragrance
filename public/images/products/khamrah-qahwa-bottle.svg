@@ -95,7 +95,7 @@
 
   <!-- Perfume Name -->
   <text x="400" y="566" text-anchor="middle" fill="#F5F2EB" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="3.5">KHAMRAH QAHWA</text>
-  <text x="400" y="594" text-anchor="middle" fill="#D4AF37" font-family="Arial, Helvetica, sans-serif" font-size="10.5" letter-spacing="3">SPICED COFFEE & VANILLA</text>
+  <text x="400" y="594" text-anchor="middle" fill="#D4AF37" font-family="Arial, Helvetica, sans-serif" font-size="10.5" letter-spacing="3">SPICED COFFEE &amp; VANILLA</text>
   <text x="400" y="636" text-anchor="middle" fill="#A6A095" font-family="Arial, Helvetica, sans-serif" font-size="9.5" letter-spacing="2.5">EXTRAIT DE PARFUM • 30%</text>
 
   <!-- Subtle Footer Caption -->

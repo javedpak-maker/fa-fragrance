@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <radialGradient id="boxLight" cx="50%" cy="42%" r="56%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.16"/>
+      <stop offset="58%" stop-color="#111115" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="boxFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181E"/>
+      <stop offset="50%" stop-color="#101014"/>
+      <stop offset="100%" stop-color="#09090C"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8A6B20"/>
+      <stop offset="50%" stop-color="#F2D77D"/>
+      <stop offset="100%" stop-color="#8A6B20"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="#0A0A0C"/>
+  <rect width="800" height="1000" fill="url(#boxLight)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#D4AF37" stroke-opacity="0.16" stroke-width="1"/>
+
+  <text x="400" y="76" text-anchor="middle" fill="#D4AF37" fill-opacity="0.72" font-family="Arial, Helvetica, sans-serif" font-size="11.5" letter-spacing="6">SIGNATURE PRESENTATION COFFRET</text>
+
+  <!-- Rigid Obsidian Gift Box -->
+  <rect x="190" y="160" width="420" height="630" rx="6" fill="url(#boxFace)" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Box Side Depth Illusion -->
+  <polygon points="610,164 646,192 646,818 610,790" fill="#09090B" stroke="#D4AF37" stroke-opacity="0.18"/>
+  <polygon points="190,790 610,790 646,818 226,818" fill="#060608" stroke="#D4AF37" stroke-opacity="0.14"/>
+
+  <!-- Gold Horizontal Ribbon Band -->
+  <rect x="190" y="346" width="420" height="4" fill="url(#goldTrim)" fill-opacity="0.8"/>
+
+  <!-- Embossed Gold Emblem -->
+  <rect x="330" y="218" width="140" height="92" rx="3" fill="none" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="400" y="274" text-anchor="middle" fill="#E6C65C" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="6">FA</text>
+
+  <!-- Gold Stamped Typography -->
+  <text x="400" y="458" text-anchor="middle" fill="#F5F2EB" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="5">IMPERIAL VALLEY</text>
+  <text x="400" y="496" text-anchor="middle" fill="#D4AF37" font-family="Arial, Helvetica, sans-serif" font-size="11.5" letter-spacing="4">LEATHER & OUD</text>
+  <line x1="330" y1="534" x2="470" y2="534" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="400" y="574" text-anchor="middle" fill="#A6A095" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3">EXTRAIT DE PARFUM • 32%</text>
+  <text x="400" y="732" text-anchor="middle" fill="#D4AF37" fill-opacity="0.78" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="6">FA FRAGRANCE</text>
+
+  <text x="400" y="920" text-anchor="middle" fill="#A6A095" fill-opacity="0.7" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3">SHOCK-PROTECTED VELVET INSERT  •  GIFT READY</text>
+</svg>

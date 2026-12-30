@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #0a0a0c;
+  --bg-velvet: #141418;
+  --bg-velvet-hover: #1a1a20;
+  --gold: #d4af37;
+  --gold-hover: #e6c65c;
+  --gold-border: rgba(212, 175, 55, 0.18);
+  --gold-border-strong: rgba(212, 175, 55, 0.42);
+  --text-ivory: #f5f2eb;
+  --text-sand: #a6a095;
+  --whatsapp: #1e8e5a;
+  --whatsapp-hover: #24a368;
+}
+
+@theme inline {
+  --color-obsidian: #0a0a0c;
+  --color-velvet: #141418;
+  --color-gold: #d4af37;
+  --color-gold-light: #e6c65c;
+  --color-ivory: #f5f2eb;
+  --color-sand: #a6a095;
+  --color-emerald-wa: #1e8e5a;
+  --color-emerald-wa-hover: #24a368;
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Luxury Editorial Serif Utility */
+.font-editorial {
+  font-family: var(--font-cormorant), Georgia, "Times New Roman", serif;
+}
+
+/* Subtle Gold Surface Border */
+.luxury-card {
+  background-color: var(--bg-velvet);
+  border: 1px solid var(--gold-border);
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.luxury-card:hover {
+  border-color: var(--gold-border-strong);
+}
+
+/* Gold Gradient Text */
+.text-gold-gradient {
+  background: linear-gradient(120deg, #b88c24 0%, #f1d77e 48%, #d4af37 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0c;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.28);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
